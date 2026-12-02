@@ -34,6 +34,7 @@ pub const LINUX: &str = "linux";
 pub const NETBSD: &str = "netbsd";
 pub const NTO: &str = "nto";
 pub const OPENBSD: &str = "openbsd";
+pub const POWEROS: &str = "poweros";
 pub const REDOX: &str = "redox";
 pub const SOLARIS: &str = "solaris";
 pub const VITA: &str = "vita";
