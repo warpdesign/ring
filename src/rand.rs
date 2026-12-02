@@ -137,6 +137,7 @@ impl crate::sealed::Sealed for SystemRandom {}
     target_os = "linux",
     target_os = "netbsd",
     target_os = "openbsd",
+    target_os = "poweros",
     target_os = "redox",
     target_os = "solaris",
     target_os = "vita",
